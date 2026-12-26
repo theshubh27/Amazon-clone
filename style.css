@@ -1,0 +1,295 @@
+*{
+    margin:0px;
+    font-family: Arial;
+    border: border-box;
+
+}
+
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.navlogo{
+    width: 100px;
+    height: 50px;
+
+   
+}
+
+
+
+.logo{
+    background-image: url(images.png);
+    width: 100%;
+    height: 50px;
+    background-size: cover;
+}
+
+.navlogo :hover{
+    border: 1.5px solid white;
+}
+
+
+
+/** deleid**/
+.address1{
+    font-size: 12px;
+    color: #cccccc;
+    margin-left: 20px;
+}
+
+.address2{
+    font-size: 14px;
+    color: #ffffff;
+    font-style: bold;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.nav-address :hover{
+     border: 1.5px solid white;
+}
+/**search**/
+.nav-search{
+    display: flex;
+    width: 650px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: aqua;
+
+}
+
+
+.all{
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border: none;
+    background-color: #cccccc;
+}
+
+.search-item{
+    width: 600px;
+    font-size: 1rem;
+    border: none;
+
+
+}
+
+.search-icon{
+    width: 45px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(214, 177, 83);
+    font-size: 1.2rem;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+
+
+.hello{
+    font-size: 12px;
+
+}
+
+.account{
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.return{
+    font-size: 12px;
+
+}
+
+.order{
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.border:hover{
+    border: 1.5px solid white;
+}
+
+
+
+/**carts*/
+.cart i{
+    font-size: 30px;
+}
+
+
+
+
+/**pamnel**/
+.menu{
+    height: 39px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly ;
+}
+
+.panel-ops p{
+    display:inline;
+    margin-left:13px;
+} 
+
+.panel-ops {
+    width: 70%;
+}
+
+/**hero section**/
+.hero-section{
+    background-image: url(hero_image.jpg);
+    height: 450px;
+    background-size:cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    
+
+}
+
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:80%;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+.hero-msg a{
+    color: #007185;
+    font-size: 14px;
+}
+
+/** shop**/
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    flex-wrap: wrap;
+
+
+}
+
+
+
+
+.box{
+    border: 2px solid black;
+    height: 400px;
+    width: 20%; 
+    background-color: white;
+    padding: 15px 0px 15px;
+    margin: 5px;
+}
+
+
+
+.box1 div {
+    background-image: url(kitchen.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+
+
+
+.box2 div {
+    background-image: url(cosmetics.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+
+
+.box3 div {
+    background-image: url(electronic.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+
+
+
+.box4 div {
+    background-image: url(pet.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+
+.box5 div {
+    background-image: url(foot.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+.box6 div {
+    background-image: url(table.jpg);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+.box7 div {
+    background-image: url(laptops.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+.box8 div {
+    background-image: url(Clothings.avif);
+    background-size: cover;
+    height: 350px;
+    width: 100%;
+}
+
+
+
+/**footer**/
+
+footer{
+    margin-top: 5px;
+}
+
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height:500px;
+    display: flex;
+}
+
